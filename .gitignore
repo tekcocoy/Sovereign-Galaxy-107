@@ -1,0 +1,27 @@
+# --- ARCHITECT'S FILTERS ---
+
+# System Files (Mga basurang kusa nililikha ng OS)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private Drafts & Local Notes
+# Dito mo ilalagay ang mga files na ayaw mong makita sa GitHub
+private_notes.txt
+*.log
+drafts/
+vault/classified_original/
+
+# IDE/Editor Configs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local Environment
+node_modules/
+.env
+
+# Backups
+*.bak
+*.tmp

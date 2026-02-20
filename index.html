@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sovereign Galaxy 107 | The Architect</title>
+    
+    <meta name="description" content="Official Command Center of Sovereign Galaxy 107. Secure ecosystem for high-value assets and strategic alliances.">
+    <meta property="og:title" content="Sovereign Galaxy 107 | The Architect">
+    <meta property="og:description" content="In a world of noise, we operate in the frequency of truth.">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="integrity-shield">
+        <div class="scanner"></div>
+        <h1>INTEGRITY SHIELD: ACTIVE</h1>
+        <input type="password" id="access-key" placeholder="ENTER ALLY KEY">
+        <button onclick="verifyAccess()">SYNC FREQUENCY</button>
+    </div>
+
+    <main id="main-portal" style="display:none;">
+        <header>
+            <h1 class="glitch-text">SPOT 107: SECURED</h1>
+            <p>Welcome, Architect. All systems operational.</p>
+        </header>
+
+        <section id="the-forge">
+            <h2>THE FORGE: ISSUE CERTIFICATE</h2>
+            <input type="text" id="ally-name" placeholder="ALLY NAME">
+            <input type="text" id="ally-role" placeholder="ROLE (e.g. Lead Strategist)">
+            <button onclick="generateCertificate()">FORGE CREDENTIALS</button>
+        </section>
+
+        <section id="vault">
+            <h2>THE VAULT (A-Z ASSETS)</h2>
+            <ul id="asset-list">
+                <li><a href="#">Blueprint_Alpha.pdf</a></li>
+                <li><a href="#">Sovereign_Anthem_v1.mp3</a></li>
+            </ul>
+        </section>
+
+        <div id="certificate-container" style="display:none;">
+            <div class="cert-card">
+                <h3>CERTIFICATE OF ALIGNMENT</h3>
+                <h1 id="display-name">[NAME]</h1>
+                <p>is recognized as an Official Ally of</p>
+                <h2>SOVEREIGN GALAXY 107</h2>
+                <div class="signature">The Architect</div>
+                <small>Digital Signature Verified</small>
+            </div>
+            <button onclick="printCert()">DOWNLOAD PDF (PRINT)</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

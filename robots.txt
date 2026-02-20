@@ -1,0 +1,19 @@
+# 🌌 SOVEREIGN GALAXY 107 - ROBOTS PROTOCOL
+# "Control the flow of information to maintain the frequency."
+
+User-agent: *
+# Payagan ang pag-index sa main site para mahanap ka ng mga tamang Allies.
+Allow: /
+Allow: /index.html
+Allow: /style.css
+Allow: /script.js
+
+# DISALLOW: I-block ang mga sensitibong area mula sa search results.
+# Ayaw nating lumabas sa Google ang iyong private forge o security logs.
+Disallow: /vault/private/
+Disallow: /admin/
+Disallow: /logs/
+Disallow: /404.html
+
+# SITEMAP: Gabay para sa mga search engines (Palitan ang URL ng sa GitHub Pages mo)
+Sitemap: https://tekcocoy.github.io/Sovereign-Galaxy-107/sitemap.xml
