@@ -1,5 +1,3 @@
-# Sovereign-Galaxy-107
-"A sovereign digital infrastructure featuring an automated ally management system, encrypted vault access, and a cinematic UI/UX. Built with HTML5, CSS3, and Vanilla JavaScript. Integrated with an Integrity Shield security layer and an automated Certificate Forge."
 # 🌌 Sovereign Galaxy 107
 ### *“In a world of noise, we operate in the frequency of truth.”*
 
