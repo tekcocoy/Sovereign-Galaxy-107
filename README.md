@@ -37,3 +37,31 @@ Ang lahat ng assets, code, at disenyo sa loob ng Galaxy 107 ay pagmamay-ari ng *
 ---
 **"The blueprints are set. The Galaxy is online."**
 *Operated by The Architect | © 2026 Sovereign Galaxy 107*
+# 🌌 Sovereign Galaxy 107
+### *“In a world of noise, we operate in the frequency of truth.”*
+
+![Version](https://img.shields.io/badge/Version-1.0.0--The--Origin-gold)
+![Security](https://img.shields.io/badge/Integrity_Shield-Engaged-blue)
+
+## 🏛️ Project Overview
+Ang **Sovereign Galaxy 107** ay isang independent digital infrastructure na binuo upang magsilbing sentralisadong hub para sa sining, teknolohiya, at pandaigdigang alyansa.
+
+---
+
+## 📖 Quick Access
+Para sa mga bagong Allies at Strategists, basahin ang opisyal na dokumentasyon dito:
+👉 **[OPERATIONS MANUAL (SOP)](MANUAL.md)**
+
+---
+
+## 🚀 Key Features
+* **Integrity Shield:** Frequency-based access control.
+* **The Forge:** Automated ally credentialing with digital signature.
+* **Spot 107 Vault:** Secure repository for A-Z Assets.
+
+## 🛠️ Tech Stack
+- **Lightweight Vanilla Engine:** Optimized for speed and low-latency security.
+- **Hardware Accelerated CSS:** Cinematic UI/UX experience.
+
+---
+*Operated by The Architect | © 2026 Sovereign Galaxy 107*
